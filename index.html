@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philippine Popular Culture | Digital Portfolio</title>
+<meta name="description" content="Digital portfolio on Filipino cartoons, Sarah Geronimo and Taylor Swift, and Panabo City's experience economy.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  HOW TO FIND WHAT TO CHANGE
+  1. Open index.html in a browser with ?edit at the end (index.html?edit) or press the E key.
+     Every spot that needs your attention gets a pink dashed outline and is listed in a panel.
+  2. In the code, search for  data-edit  or  EDIT:  to jump to each one.
+  Types: PHOTO = swap the image file, PERSONAL = write in your own words,
+         VERIFY = check the fact against a source, ADD = fill in missing details.
+  Normal visitors see a clean, finished page with no markers.
+-->
+
+<div id="progress" aria-hidden="true"></div>
+
+<!-- NAVIGATION -->
+<nav id="nav">
+  <a class="brand" href="#home">Pop Culture Portfolio</a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+  <div id="links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#part1">Cartoons</a>
+    <a href="#part2">Performers</a>
+    <a href="#part3">Panabo</a>
+    <a href="#refs">References</a>
+    <button id="themeBtn" aria-label="Switch light or dark theme">Theme</button>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <svg class="sun" viewBox="0 0 200 200" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="6" stroke-linecap="round">
+      <path d="M100 8v26M100 166v26M8 100h26M166 100h26M35 35l18 18M147 147l18 18M165 35l-18 18M53 147l-18 18"/>
+    </g>
+    <circle cx="100" cy="100" r="42" fill="currentColor"/>
+  </svg>
+  <!-- EDIT: PHOTO. Replace images/profile.svg with your formal photo (square works best), e.g. images/profile.jpg. Update alt text. -->
+  <figure class="photo round">
+    <img src="images/profile.jpg" alt="Formal photo of the author" data-edit="PHOTO: your formal photo (images/profile.jpg)">
+  </figure>
+  <h1>Philippine Popular Culture</h1>
+  <p class="lead">Cartoons we grew up with, music that shapes us, and places that sell experiences.</p>
+  <!-- EDIT: name, program and section -->
+  <p><span data-edit="PERSONAL: your full name">Lourenza Kim M. Otbot</span> · <span >BSIS</span></p>
+  <a class="btn" href="#about">View portfolio</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About this portfolio</h2>
+  <div class="card">
+    <p>This is my final summative assessment. It has three parts: Filipino cartoons, my favorite Filipino and foreign performers, and a critique of Panabo City's experience economy using Marxism and Functionalism.</p>
+    <!-- EDIT: PERSONAL. Rewrite in your own words. -->
+    <p data-edit="PERSONAL: rewrite in your own words">While making this portfolio I learned that popular culture is more than entertainment. The cartoons, songs and cafés around us carry values, beliefs and economic choices. What surprised me most was how much Filipino folklore still shows up in modern media.</p>
+  </div>
+  <div class="chips" aria-label="Themes">
+    <span>Folklore</span><span>Foreign influence</span><span>Identity</span><span>Experience economy</span><span>Marxism</span><span>Functionalism</span>
+  </div>
+  <div class="grid3">
+    <a class="card link" href="#part1"><h3>Part 1</h3><p>Filipino cartoons and how they shape children.</p></a>
+    <a class="card link" href="#part2"><h3>Part 2</h3><p>Sarah Geronimo, Taylor Swift and what they mean to me.</p></a>
+    <a class="card link" href="#part3"><h3>Part 3</h3><p>Panabo City's experience economy, seen through two theories.</p></a>
+  </div>
+</section>
+
+<div class="weave" aria-hidden="true"></div>
+
+<!-- PART 1 -->
+<section id="part1">
+  <p class="eyebrow">Part 1</p>
+  <h2>Cartoons as a child's first lesson in culture</h2>
+  <p class="intro">I picked two popular works and one that deserves more attention. Choose a tab to read each one.</p>
+
+  <div class="tabs" data-tabs>
+    <div role="tablist" aria-label="Cartoons">
+      <button role="tab">Pugad Baboy</button>
+      <button role="tab">Trese</button>
+      <button role="tab">Dayo</button>
+    </div>
+
+    <div role="tabpanel" class="card">
+      <!-- EDIT: PHOTO. Replace the image and the credit line. -->
+      <figure class="photo">
+        <img src="images/pugad-baboy.jpeg" alt="Pugad Baboy komiks strip" data-edit="PHOTO: Pugad Baboy picture (images/pugad-baboy.jpg)">
+        <figcaption data-edit="PHOTO CREDIT: add the real source">Image: add source and credit</figcaption>
+      </figure>
+      <h3>Pugad Baboy <small>Popular · komiks strip</small></h3>
+      <p><b>Creator:</b> Pol Medina Jr. It began in the Philippine Daily Inquirer and follows a neighborhood of pigs and their human neighbors.</p>
+      <p><b>Audience:</b> teens and adults.</p>
+      <p><b>Culture reflected:</b> tsismisan, close neighbors, humor during hardship, and satire of politics and corruption.</p>
+      <p data-edit="PERSONAL: name a strip or character you really remember">I remember the strips where the pigs shrug off a typhoon or a bad government decision with a joke. It made me think that Filipinos often laugh at problems to keep them bearable, while still pointing out who is responsible.</p>
+    </div>
+
+    <div role="tabpanel" class="card">
+      <figure class="photo">
+        <img src="images/trese.jpeg" alt="Alexandra Trese from the Netflix series" data-edit="PHOTO: Trese picture (images/trese.jpg)">
+        <figcaption data-edit="PHOTO CREDIT: add the real source">Image: add source and credit</figcaption>
+      </figure>
+      <h3>Trese <small>Popular · Netflix anime</small></h3>
+      <p data-edit="VERIFY: production credits on the Netflix page"><b>Source:</b> the komiks by Budjette Tan and Kajo Baldisimo, adapted by Netflix.</p>
+      <p><b>Audience:</b> older teens and adults, because it is dark crime horror.</p>
+      <p><b>Culture reflected:</b> belief in the aswang and engkanto, and crime and corruption in Manila. Old beliefs live on inside a modern city.</p>
+      <p data-edit="PERSONAL: how you actually felt">Seeing the aswang and engkanto on a global platform made me proud. These stories used to live in the tales of grandparents and in small komiks, and now the whole world can watch them.</p>
+    </div>
+
+    <div role="tabpanel" class="card">
+      <figure class="photo">
+        <img src="images/dayo.jpeg" alt="Bubuy from Dayo: Sa Mundo ng Elementalia" data-edit="PHOTO: Dayo picture or poster (images/dayo.jpg)">
+        <figcaption data-edit="PHOTO CREDIT: add the real source">Image: add source and credit</figcaption>
+      </figure>
+      <h3>Dayo: Sa Mundo ng Elementalia <small>Unique · animated film</small></h3>
+      <p data-edit="VERIFY: 2008 date and “first all-digital” claim with a source"><b>Producer:</b> Cutting Edge Productions (2008), described as the first all-digital full-length Filipino animated feature. Eleven-year-old Bubuy enters a land of mythical creatures to save his grandparents.</p>
+      <p><b>Audience:</b> children and families.</p>
+      <p><b>Culture reflected:</b> love for family, courage in the face of fear, and Philippine mythology. The manananggal, usually scary, becomes a friendly guardian.</p>
+      <p data-edit="PERSONAL: say whether you watched it and what you noticed">What stands out to me is that the manananggal, usually a figure of fear, becomes a protector. A story can stay loyal to the old myth and still be kind to a young audience.</p>
+    </div>
+  </div>
+
+  <h3>How cartoons influence children</h3>
+  <p>Children copy what they see. Characters who help family and respect elders make those habits look normal, and a cartoon's language shapes the language a child feels at home in. When most cartoons are foreign or dubbed, children may learn faraway settings before their own heritage. A story like Dayo tells them their own folklore is worth a feature film.</p>
+  <h3>My insight</h3>
+  <p>Cartoons both preserve and change culture. Trese keeps the aswang alive for a new audience. Dayo changes the manananggal into a hero. That kind of change is healthy as long as the roots stay recognizable, but local cartoons are still few, so supporting them matters. <span data-edit="PERSONAL: your own childhood viewing memory">As a child I mostly watched imported cartoons, so I learned about those worlds before I learned about my own folklore.</span></p>
+</section>
+
+<div class="weave" aria-hidden="true"></div>
+
+<!-- PART 2 -->
+<section id="part2">
+  <p class="eyebrow">Part 2</p>
+  <h2>Sarah Geronimo and Taylor Swift</h2>
+
+  <div class="grid2">
+    <div class="card">
+      <figure class="photo">
+        <img src="images/sarah-geronimo.webp" alt="Sarah Geronimo performing live on stage">
+        <figcaption>Image: Sarah Geronimo live in concert performing for her audience</figcaption>
+      </figure>
+      <h3>Sarah Geronimo <small>Filipino performer</small></h3>
+      <p data-edit="VERIFY: Star for a Night 2002 and the “Pop Star Royalty” title; add award counts only if you can cite them">She won Star for a Night in 2002 and is known as the “Pop Star Royalty.” She sings and acts in films and on TV.</p>
+    </div>
+    <div class="card">
+      <figure class="photo">
+        <img src="images/taylor-swift.webp" alt="Taylor Swift performing live with an acoustic guitar">
+        <figcaption>Image: Taylor Swift live on stage playing acoustic guitar during a stadium concert</figcaption>
+      </figure>
+      <h3>Taylor Swift <small>Foreign performer</small></h3>
+      <p data-edit="ADD: a source for the biography">An American singer-songwriter who moved from country to pop. She writes her own songs and re-recorded her early albums to own her work.</p>
+    </div>
+  </div>
+
+  <h3>Sarah G: foreign influence, Filipino identity</h3>
+  <p>Her music draws on Western pop and R&amp;B vocals, hip-hop influenced choreography, and the polished staging of international concerts. She still sings mostly in Tagalog, acts in Filipino films and teleseryes, and sings about love, faith and family.</p>
+
+  <div class="card feature">
+    <h3>Case study: “Tala”</h3>
+    <p>“Tala” means <em>star</em>. On the surface it is a love song about seeing stars in someone's eyes. The deeper reading is that the star stands for hope, being seen and being valued. It also fits Sarah, who first rose to fame on a talent show.</p>
+    <div class="two">
+      <div><b>Foreign influence</b><p data-edit="VERIFY: Billboard World Digital Song Sales chart claim">A dance-pop sound that reached Billboard's World Digital Song Sales chart.</p></div>
+      <div><b>Filipino identity</b><p data-edit="VERIFY: dance craze and ad details">Sung in Tagalog, simple sincere images, and a dance craze seen on everyday TV and ads.</p></div>
+    </div>
+    <p>Some sites translate “tala” as “notes,” but it means star. “Tala” matters to me because it made a Filipino pop song feel like something everyone could dance to together.</p>
+  </div>
+
+  <h3>Taylor Swift and my philosophy</h3>
+  <div class="card feature">
+    <h3>Case study: “I Hate It Here”</h3>
+    <p>From <em>The Tortured Poets Department</em> (2024), the song is about escaping into imagined worlds and past eras when the present hurts. I relate because I also build my own world to escape pain and reality. Taylor shows that imagination can comfort us, but the song is honest that it is an escape. She turns the feeling into art instead of hiding it.</p>
+    <blockquote>It is okay to retreat for a while to heal, but I need to come back, face reality, and turn what I feel into something meaningful.</blockquote>
+    <p data-edit="PERSONAL: replace with a real example from your life">For example, when school gets overwhelming, I retreat into music or writing for a night, then return to my tasks with a clearer head.</p>
+  </div>
+
+  <p>Filipino performers adapt global trends for local audiences, and foreign performers give us new ideas about self-expression. Popular culture is always a mix. What matters is what we choose to keep.</p>
+</section>
+
+<div class="weave" aria-hidden="true"></div>
+
+<!-- PART 3 -->
+<section id="part3">
+  <p class="eyebrow">Part 3</p>
+  <h2>Panabo City's experience economy</h2>
+  <p class="intro">An experience economy sells memorable experiences, not just products. Panabo is known as the Banana Capital of the Philippines.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <figure class="photo">
+        <img src="images/annex-coffee.jpg" alt="Annex Coffee Roaster, Panabo City" data-edit="PHOTO: use your own photo of Annex (images/annex-coffee.jpg)">
+        <figcaption>Photo: Annex Coffee Facebook Page</figcaption>
+      </figure>
+      <h3>Annex Coffee Roaster</h3>
+      <p>A small-batch roaster in Panabo City, started in 2022, sourcing coffee from the Philippines and abroad. Its tagline is “Craft over convenience.” The experience is the roasting craft, the story behind each coffee and the café setting.</p>
+      <p>The setting turns a cup of coffee into a small experience: you see the craft, hear the story, and stay longer than you planned.</p>
+    </div>
+    <div class="card">
+      <figure class="photo">
+        <img src="images/agriya.jpg" alt="Agriya by Damosa Land" data-edit="PHOTO: Agriya or festival picture (images/agriya.jpg)">
+        <figcaption data-edit="PHOTO CREDIT: add the real source">Image:  Agriya Facebook Page</figcaption>
+      </figure>
+      <h3>Agriya by Damosa Land</h3>
+      <p data-edit="VERIFY: the 2025 tourism award. Replace this place if you have not visited or cannot source it">Described as an agri-tourism township with a “Naturetainment” area where children learn farming hands-on. It was reported to have won a tourism award in 2025.</p>
+    </div>
+  </div>
+
+  <h3>Two lenses</h3>
+  <div class="tabs" data-tabs>
+    <div role="tablist" aria-label="Perspectives">
+      <button role="tab">Marxist</button>
+      <button role="tab">Functionalist</button>
+    </div>
+    <div role="tabpanel" class="card">
+      <ul>
+        <li data-edit="VERIFY: who owns Annex Coffee Roaster"><b>Ownership:</b> Agriya belongs to a large developer, Damosa Land. Annex appears to be a small local business.</li>
+        <li><b>Who benefits most:</b> owners and investors profit from selling experiences, while workers earn wages.</li>
+        <li data-edit="VERIFY: current Annex prices"><b>Class and access:</b> a ₱150 to ₱200 coffee or a paid attraction is not equally affordable for farm workers or low-income families. Free public spaces and festivals reach more people.</li>
+      </ul>
+    </div>
+    <div role="tabpanel" class="card">
+      <ul>
+        <li data-edit="VERIFY: Anflo Industrial Estate job figure and source"><b>Economy and jobs:</b> baristas, tourism staff, vendors and suppliers earn from these places. The Anflo Industrial Estate was reported to have created almost 1,500 jobs.</li>
+        <li><b>Community and tourism:</b> they give residents places to meet and give the city an identity beyond bananas.</li>
+        <li><b>Stability:</b> they diversify an economy that depends heavily on one crop.</li>
+      </ul>
+    </div>
+  </div>
+
+  <p>Functionalism explains why these places are useful. Marxism explains why their benefits are not shared equally. Both are right about different things. The experience economy helps Panabo, but unevenly. Jobs and tourism benefit the community, yet ownership and profit sit with a few, and entry costs leave out low-income residents. The city benefits most when local businesses like Annex can grow and free community events keep experiences accessible. <span data-edit="PERSONAL: your own local example">A free town fiesta or public plaza event, for example, lets families enjoy the city without buying anything.</span></p>
+</section>
+
+<div class="weave" aria-hidden="true"></div>
+
+<!-- REFERENCES -->
+<section id="refs">
+  <p class="eyebrow">Sources</p>
+  <h2>References</h2>
+  <!-- EDIT: ADD. For each source add title, date, URL and access date in your instructor's citation style. -->
+  <ol class="refs">
+    <li data-edit="ADD: article title, date, URL, access date">Sunstar Davao. Panabo City and Agriya coverage. Online news.</li>
+    <li data-edit="ADD: article title, date, URL, access date">Manila Bulletin. Panabo agri-innovation article. Online news.</li>
+    <li data-edit="ADD: page title, URL, access date">City Government of Panabo. Official website.</li>
+    <li>Annex Coffee Roaster. <a href="https://annexcoffee.shop">annexcoffee.shop</a> <span data-edit="ADD: access date">(accessed date)</span></li>
+    <li data-edit="ADD: article titles, dates, URLs, access dates">ABS-CBN. Articles on Sarah Geronimo and “Tala.” Online news.</li>
+    <li data-edit="ADD: article title, date, URL, access date">Philstar. “Tala” coverage. Online news.</li>
+    <li data-edit="ADD: page URL, access date">Netflix. Trese. Streaming series page.</li>
+  </ol>
+  <div class="card">
+    <h3>Contact</h3>
+    <!-- EDIT: email and social link -->
+    <p><a href="lourenzakimo@gmail.com" >lourenzakimo@gmail.com</a> · <a href="https://web.facebook.com/lourenkim.otbot/">Lourenza Otbot</a></p>
+  </div>
+</section>
+
+<footer>Designed and written by <span data-edit="PERSONAL: your name">Your Full Name</span></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
